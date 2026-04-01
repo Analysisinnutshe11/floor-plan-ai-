@@ -1,0 +1,465 @@
+{
+  "plot_width": 13.63,
+  "plot_height": 11.98,
+  "rooms": [
+    {
+      "name": "living_room",
+      "label": "Living Room",
+      "zone": "public",
+      "x": 0,
+      "y": 0,
+      "width": 6.94,
+      "height": 5.2,
+      "area_sqft": 350,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 3.47
+        }
+      ],
+      "windows": [
+        {
+          "wall": "bottom",
+          "pos": 2.08,
+          "width": 1.0
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Sofa",
+          "x": 0.2,
+          "y": 0.2,
+          "w": 2.2,
+          "h": 0.9
+        },
+        {
+          "name": "Coffee Table",
+          "x": 2.55,
+          "y": 0.2,
+          "w": 1.2,
+          "h": 0.6
+        },
+        {
+          "name": "TV Unit",
+          "x": 3.9,
+          "y": 0.2,
+          "w": 1.8,
+          "h": 0.4
+        }
+      ]
+    },
+    {
+      "name": "dining",
+      "label": "Dining",
+      "zone": "public",
+      "x": 6.94,
+      "y": 0,
+      "width": 4.07,
+      "height": 5.2,
+      "area_sqft": 120,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 8.98
+        }
+      ],
+      "windows": [
+        {
+          "wall": "bottom",
+          "pos": 8.16,
+          "width": 1.0
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Dining Table",
+          "x": 7.14,
+          "y": 0.2,
+          "w": 1.6,
+          "h": 0.9
+        },
+        {
+          "name": "Chairs",
+          "x": 8.89,
+          "y": 0.2,
+          "w": 1.6,
+          "h": 0.4
+        }
+      ]
+    },
+    {
+      "name": "entrance",
+      "label": "Entrance",
+      "zone": "public",
+      "x": 11.01,
+      "y": 0,
+      "width": 2.62,
+      "height": 5.2,
+      "area_sqft": 50,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 12.32
+        }
+      ],
+      "windows": [
+        {
+          "wall": "bottom",
+          "pos": 11.8,
+          "width": 1.0
+        }
+      ],
+      "furniture": []
+    },
+    {
+      "name": "kitchen",
+      "label": "Kitchen",
+      "zone": "service",
+      "x": 0,
+      "y": 5.2,
+      "width": 5.2,
+      "height": 3.05,
+      "area_sqft": 120,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 2.6
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 2.6,
+          "width": 0.7
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Counter",
+          "x": 0.2,
+          "y": 5.4,
+          "w": 2.4,
+          "h": 0.6
+        },
+        {
+          "name": "Stove",
+          "x": 2.75,
+          "y": 5.4,
+          "w": 0.6,
+          "h": 0.6
+        },
+        {
+          "name": "Sink",
+          "x": 3.5,
+          "y": 5.4,
+          "w": 0.5,
+          "h": 0.5
+        }
+      ]
+    },
+    {
+      "name": "study",
+      "label": "Study",
+      "zone": "service",
+      "x": 5.2,
+      "y": 5.2,
+      "width": 4.75,
+      "height": 3.05,
+      "area_sqft": 100,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 7.58
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 7.58,
+          "width": 0.7
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Desk",
+          "x": 5.4,
+          "y": 5.4,
+          "w": 1.4,
+          "h": 0.6
+        },
+        {
+          "name": "Chair",
+          "x": 6.95,
+          "y": 5.4,
+          "w": 0.5,
+          "h": 0.5
+        },
+        {
+          "name": "Bookshelf",
+          "x": 7.6,
+          "y": 5.4,
+          "w": 1.2,
+          "h": 0.3
+        }
+      ]
+    },
+    {
+      "name": "utility",
+      "label": "Utility",
+      "zone": "service",
+      "x": 9.95,
+      "y": 5.2,
+      "width": 3.68,
+      "height": 3.05,
+      "area_sqft": 60,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 11.79
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 11.79,
+          "width": 0.7
+        }
+      ],
+      "furniture": []
+    },
+    {
+      "name": "master_bedroom",
+      "label": "Master Bedroom",
+      "zone": "private",
+      "x": 0,
+      "y": 8.25,
+      "width": 3.06,
+      "height": 3.73,
+      "area_sqft": 180,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 1.53
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 1.53,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "King Bed",
+          "x": 0.2,
+          "y": 8.45,
+          "w": 1.8,
+          "h": 2.0
+        },
+        {
+          "name": "Wardrobe",
+          "x": 0.2,
+          "y": 9.2,
+          "w": 1.8,
+          "h": 0.6
+        }
+      ]
+    },
+    {
+      "name": "bedroom_2",
+      "label": "Bedroom 2",
+      "zone": "private",
+      "x": 3.06,
+      "y": 8.25,
+      "width": 2.79,
+      "height": 3.73,
+      "area_sqft": 150,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 4.46
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 4.46,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Bed",
+          "x": 3.26,
+          "y": 8.45,
+          "w": 1.5,
+          "h": 2.0
+        },
+        {
+          "name": "Wardrobe",
+          "x": 3.26,
+          "y": 9.2,
+          "w": 1.2,
+          "h": 0.6
+        }
+      ]
+    },
+    {
+      "name": "bedroom_3",
+      "label": "Bedroom 3",
+      "zone": "private",
+      "x": 5.85,
+      "y": 8.25,
+      "width": 2.79,
+      "height": 3.73,
+      "area_sqft": 150,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 7.24
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 7.24,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Bed",
+          "x": 6.05,
+          "y": 8.45,
+          "w": 1.5,
+          "h": 2.0
+        },
+        {
+          "name": "Wardrobe",
+          "x": 6.05,
+          "y": 9.2,
+          "w": 1.2,
+          "h": 0.6
+        }
+      ]
+    },
+    {
+      "name": "master_bathroom",
+      "label": "Master Bathroom",
+      "zone": "private",
+      "x": 8.64,
+      "y": 8.25,
+      "width": 1.77,
+      "height": 3.73,
+      "area_sqft": 60,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 9.53
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 9.53,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Bathtub",
+          "x": 8.84,
+          "y": 9.3,
+          "w": 1.5,
+          "h": 0.7
+        },
+        {
+          "name": "Vanity",
+          "x": 8.84,
+          "y": 9.95,
+          "w": 0.8,
+          "h": 0.5
+        }
+      ]
+    },
+    {
+      "name": "bathroom_2",
+      "label": "Bathroom 2",
+      "zone": "private",
+      "x": 10.41,
+      "y": 8.25,
+      "width": 1.61,
+      "height": 3.73,
+      "area_sqft": 50,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 11.21
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 11.21,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Shower",
+          "x": 10.61,
+          "y": 8.45,
+          "w": 0.9,
+          "h": 0.9
+        },
+        {
+          "name": "Vanity",
+          "x": 10.61,
+          "y": 9.0,
+          "w": 0.6,
+          "h": 0.4
+        }
+      ]
+    },
+    {
+      "name": "bathroom_3",
+      "label": "Bathroom 3",
+      "zone": "private",
+      "x": 12.02,
+      "y": 8.25,
+      "width": 1.61,
+      "height": 3.73,
+      "area_sqft": 50,
+      "doors": [
+        {
+          "wall": "bottom",
+          "pos": 12.82
+        }
+      ],
+      "windows": [
+        {
+          "wall": "top",
+          "pos": 12.82,
+          "width": 0.9
+        }
+      ],
+      "furniture": [
+        {
+          "name": "Shower",
+          "x": 12.22,
+          "y": 8.45,
+          "w": 0.9,
+          "h": 0.9
+        },
+        {
+          "name": "Vanity",
+          "x": 12.22,
+          "y": 9.0,
+          "w": 0.6,
+          "h": 0.4
+        }
+      ]
+    }
+  ]
+}
